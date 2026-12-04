@@ -4,9 +4,13 @@ Visual Components 5.2 新推出了 **AutoWeld**。
 
 这个功能很好用，特别是做大型结构件离线编程。
 
-<img width="3840" height="1958" alt="image" src="https://github.com/user-attachments/assets/393b7b1c-be75-48ca-938d-f48bcb2c63b1" />
+<img width="1752" height="1164" alt="image" src="https://github.com/user-attachments/assets/cbed6353-bb8b-4323-af53-6b2c97d26280" />
 
-<img width="3840" height="1958" alt="image" src="https://github.com/user-attachments/assets/840e779a-d7a3-4fd6-a47b-c7c3bba7bd9d" />
+
+
+<img width="1752" height="1029" alt="image" src="https://github.com/user-attachments/assets/235c8bdf-6fac-42c6-833b-57a0c9af6c6a" />
+
+
 
 
 ## 我为什么做这份手册
