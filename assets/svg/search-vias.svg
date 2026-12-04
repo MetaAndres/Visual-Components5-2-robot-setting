@@ -1,0 +1,13 @@
+<svg class="diagram" data-diagram="search-vias" viewBox="0 0 480 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Via points · 进出距离">
+<style>
+text{font:11px system-ui,sans-serif;fill:#2d455b}
+path{fill:none;stroke-linejoin:round;stroke-linecap:round}
+.gridline{stroke:#d9e5ee}.trace{stroke:#2074b2;stroke-width:3}.surface-line{stroke:#718499;stroke-width:3}
+.hotline{stroke:#d89b3e;stroke-width:3}.beam{stroke:#308d7a;stroke-width:2}.neutral-wide{stroke:#6486a9;stroke-width:7}
+.dashed{stroke-dasharray:5 7}.point{fill:#65b6d9;stroke:#294372;stroke-width:2}
+.point.hot{fill:#efb45d}.spot{fill:#d6e0eb;stroke:#7b8ca1}.spot.on,.dots{fill:#4cb99b}
+.plot{fill:#edf6fc;stroke:#55748e}.tool-body,.torch{fill:#8cacc4;stroke:#3e6380}
+.zone-low{fill:#849bb3}.zone-mid{fill:#efc16d}.zone-hi{fill:#4da98e}.tick{stroke:#233752;stroke-width:2}
+.vehicle{fill:#70dfcb;stroke:#254d56}.obstacle{fill:#cb9995;stroke:#9c6058}
+</style>
+<title>Via points · 进出距离</title><path class="trace" d="M145 27V145H335V27" /><path class="hotline" d="M145 145H335" /><circle cx="145" cy="33" r="7" class="spot on" data-via="200"/><circle cx="145" cy="109" r="7" class="spot on" data-via="50"/><circle cx="145" cy="129" r="7" class="spot" data-via="20"/><circle cx="335" cy="33" r="7" class="spot on" data-via="200"/><circle cx="335" cy="109" r="7" class="spot on" data-via="50"/><circle cx="335" cy="129" r="7" class="spot" data-via="20"/><text x="145" y="166" text-anchor="middle">进侧</text><text x="335" y="166" text-anchor="middle">出侧</text></svg>

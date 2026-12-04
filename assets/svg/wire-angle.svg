@@ -1,0 +1,14 @@
+<svg class="diagram" data-diagram="wire-angle" viewBox="0 0 480 165" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wire angle · 工作角">
+<style>
+text{font:11px system-ui,sans-serif;fill:#2d455b}
+path{fill:none;stroke-linejoin:round;stroke-linecap:round}
+.gridline{stroke:#d9e5ee}.trace{stroke:#2074b2;stroke-width:3}.surface-line{stroke:#718499;stroke-width:3}
+.hotline{stroke:#d89b3e;stroke-width:3}.beam{stroke:#308d7a;stroke-width:2}.neutral-wide{stroke:#6486a9;stroke-width:7}
+.dashed{stroke-dasharray:5 7}.point{fill:#65b6d9;stroke:#294372;stroke-width:2}
+.point.hot{fill:#efb45d}.spot{fill:#d6e0eb;stroke:#7b8ca1}.spot.on,.dots{fill:#4cb99b}
+.plot{fill:#edf6fc;stroke:#55748e}.tool-body,.torch{fill:#8cacc4;stroke:#3e6380}
+.zone-low{fill:#849bb3}.zone-mid{fill:#efc16d}.zone-hi{fill:#4da98e}.tick{stroke:#233752;stroke-width:2}
+.vehicle{fill:#70dfcb;stroke:#254d56}.obstacle{fill:#cb9995;stroke:#9c6058}
+</style>
+<title>Wire angle · 工作角</title><path class="gridline" d="M28 135H452 M28 95H452 M28 55H452 M80 20V150 M160 20V150 M240 20V150 M320 20V150 M400 20V150" /><path class="surface-line" d="M55 128H427 M240 19V149" /><g data-draw="rotor" transform="rotate(45 240 128)"><path class="torch" d="M223 27H257L250 75L241 96H239L230 75Z"/>
+   <path class="beam" d="M240 91V128"/></g><circle class="point hot" cx="240" cy="128" r="6"/><text x="35" y="154" text-anchor="start">接头参考</text><text x="445" y="154" text-anchor="end">原始角 45°</text></svg>

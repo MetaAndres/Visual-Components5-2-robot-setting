@@ -1,0 +1,13 @@
+<svg class="diagram" data-diagram="time-optimize" viewBox="0 0 480 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="寻找可行路径与优化">
+<style>
+text{font:11px system-ui,sans-serif;fill:#2d455b}
+path{fill:none;stroke-linejoin:round;stroke-linecap:round}
+.gridline{stroke:#d9e5ee}.trace{stroke:#2074b2;stroke-width:3}.surface-line{stroke:#718499;stroke-width:3}
+.hotline{stroke:#d89b3e;stroke-width:3}.beam{stroke:#308d7a;stroke-width:2}.neutral-wide{stroke:#6486a9;stroke-width:7}
+.dashed{stroke-dasharray:5 7}.point{fill:#65b6d9;stroke:#294372;stroke-width:2}
+.point.hot{fill:#efb45d}.spot{fill:#d6e0eb;stroke:#7b8ca1}.spot.on,.dots{fill:#4cb99b}
+.plot{fill:#edf6fc;stroke:#55748e}.tool-body,.torch{fill:#8cacc4;stroke:#3e6380}
+.zone-low{fill:#849bb3}.zone-mid{fill:#efc16d}.zone-hi{fill:#4da98e}.tick{stroke:#233752;stroke-width:2}
+.vehicle{fill:#70dfcb;stroke:#254d56}.obstacle{fill:#cb9995;stroke:#9c6058}
+</style>
+<title>寻找可行路径与优化</title><path class="trace dashed" d="M41 131L112 70L172 108L242 57L320 120L437 52" /><path class="hotline" d="M42 132Q121 52 199 83T336 96Q407 85 437 52" /><circle class="point" cx="41" cy="131" r="6"/><circle class="point hot" cx="437" cy="52" r="6"/><text x="45" y="157" text-anchor="start">可行路径</text><text x="310" y="35" text-anchor="start">调整示意</text></svg>

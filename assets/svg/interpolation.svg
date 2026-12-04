@@ -1,0 +1,13 @@
+<svg class="diagram" data-diagram="interpolation" viewBox="0 0 480 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="路径插值">
+<style>
+text{font:11px system-ui,sans-serif;fill:#2d455b}
+path{fill:none;stroke-linejoin:round;stroke-linecap:round}
+.gridline{stroke:#d9e5ee}.trace{stroke:#2074b2;stroke-width:3}.surface-line{stroke:#718499;stroke-width:3}
+.hotline{stroke:#d89b3e;stroke-width:3}.beam{stroke:#308d7a;stroke-width:2}.neutral-wide{stroke:#6486a9;stroke-width:7}
+.dashed{stroke-dasharray:5 7}.point{fill:#65b6d9;stroke:#294372;stroke-width:2}
+.point.hot{fill:#efb45d}.spot{fill:#d6e0eb;stroke:#7b8ca1}.spot.on,.dots{fill:#4cb99b}
+.plot{fill:#edf6fc;stroke:#55748e}.tool-body,.torch{fill:#8cacc4;stroke:#3e6380}
+.zone-low{fill:#849bb3}.zone-mid{fill:#efc16d}.zone-hi{fill:#4da98e}.tick{stroke:#233752;stroke-width:2}
+.vehicle{fill:#70dfcb;stroke:#254d56}.obstacle{fill:#cb9995;stroke:#9c6058}
+</style>
+<title>路径插值</title><path class="gridline" d="M28 135H452 M28 95H452 M28 55H452 M80 20V150 M160 20V150 M240 20V150 M320 20V150 M400 20V150" /><path class="trace" d="M31 116 Q174 39 450 101" /><g class="dots"><circle cx="31.00" cy="116.00" r="2.5"/><circle cx="40.68" cy="111.02" r="2.5"/><circle cx="50.66" cy="106.35" r="2.5"/><circle cx="60.93" cy="101.99" r="2.5"/><circle cx="71.50" cy="97.94" r="2.5"/><circle cx="82.36" cy="94.19" r="2.5"/><circle cx="93.52" cy="90.76" r="2.5"/><circle cx="104.97" cy="87.63" r="2.5"/><circle cx="116.72" cy="84.82" r="2.5"/><circle cx="128.77" cy="82.31" r="2.5"/><circle cx="141.11" cy="80.11" r="2.5"/><circle cx="153.75" cy="78.22" r="2.5"/><circle cx="166.68" cy="76.64" r="2.5"/><circle cx="179.91" cy="75.37" r="2.5"/><circle cx="193.43" cy="74.40" r="2.5"/><circle cx="207.25" cy="73.75" r="2.5"/><circle cx="221.36" cy="73.40" r="2.5"/><circle cx="235.77" cy="73.37" r="2.5"/><circle cx="250.48" cy="73.64" r="2.5"/><circle cx="265.48" cy="74.22" r="2.5"/><circle cx="280.78" cy="75.11" r="2.5"/><circle cx="296.37" cy="76.31" r="2.5"/><circle cx="312.26" cy="77.82" r="2.5"/><circle cx="328.44" cy="79.63" r="2.5"/><circle cx="344.92" cy="81.76" r="2.5"/><circle cx="361.69" cy="84.19" r="2.5"/><circle cx="378.76" cy="86.94" r="2.5"/><circle cx="396.13" cy="89.99" r="2.5"/><circle cx="413.79" cy="93.35" r="2.5"/><circle cx="431.75" cy="97.02" r="2.5"/><circle cx="450.00" cy="101.00" r="2.5"/></g><text x="33" y="145" text-anchor="start">0</text><text x="450" y="144" text-anchor="end">路径终点</text></svg>

@@ -1,0 +1,13 @@
+<svg class="diagram" data-diagram="path-points" viewBox="0 0 480 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="典型弧焊路径点结构">
+<style>
+text{font:11px system-ui,sans-serif;fill:#2d455b}
+path{fill:none;stroke-linejoin:round;stroke-linecap:round}
+.gridline{stroke:#d9e5ee}.trace{stroke:#2074b2;stroke-width:3}.surface-line{stroke:#718499;stroke-width:3}
+.hotline{stroke:#d89b3e;stroke-width:3}.beam{stroke:#308d7a;stroke-width:2}.neutral-wide{stroke:#6486a9;stroke-width:7}
+.dashed{stroke-dasharray:5 7}.point{fill:#65b6d9;stroke:#294372;stroke-width:2}
+.point.hot{fill:#efb45d}.spot{fill:#d6e0eb;stroke:#7b8ca1}.spot.on,.dots{fill:#4cb99b}
+.plot{fill:#edf6fc;stroke:#55748e}.tool-body,.torch{fill:#8cacc4;stroke:#3e6380}
+.zone-low{fill:#849bb3}.zone-mid{fill:#efc16d}.zone-hi{fill:#4da98e}.tick{stroke:#233752;stroke-width:2}
+.vehicle{fill:#70dfcb;stroke:#254d56}.obstacle{fill:#cb9995;stroke:#9c6058}
+</style>
+<title>典型弧焊路径点结构</title><path class="trace dashed" d="M24 49L73 63L122 108L172 125 M358 125 L407 89 L455 48" /><path class="hotline" d="M172 125H358" /><circle class="point" cx="24" cy="49" r="5"/><text x="24" y="72" text-anchor="middle">Via</text><circle class="point" cx="73" cy="63" r="5"/><text x="73" y="50" text-anchor="middle">Approach</text><circle class="point" cx="122" cy="108" r="5"/><text x="122" y="131" text-anchor="middle">Near</text><circle class="point hot" cx="172" cy="125" r="5"/><text x="172" y="148" text-anchor="middle">Start</text><circle class="point hot" cx="235" cy="125" r="5"/><text x="235" y="148" text-anchor="middle">Process</text><circle class="point hot" cx="298" cy="125" r="5"/><text x="298" y="148" text-anchor="middle">Process via</text><circle class="point hot" cx="358" cy="125" r="5"/><text x="358" y="148" text-anchor="middle">End</text><circle class="point" cx="407" cy="89" r="5"/><text x="407" y="116" text-anchor="middle">Away</text><circle class="point" cx="455" cy="48" r="5"/><text x="455" y="71" text-anchor="middle">Departure</text></svg>
