@@ -1,11 +1,4 @@
-# 来源与使用范围
 
-## 原文与截图
-
-- 中文说明由用户在本任务提供。保留正文、章节、表格及原有建议，将 Groups 移入 Process 附录。原会话里无法独立访问的引用改为对应的站外来源，移除了会话引用图标等导出残留。
-- 7 张 ARC-2000i 软件截图均由用户提供，按上传顺序对应 Common、Path、Auto search、Setup、Solver → Process、Solver → Search、Solver → Via，图像原始字节随包保存。
-- 从原会话取回的 6 张 SVG 保留了原始图形源码，文件名为 `multipass.svg`、`joint-ptp.svg`、`linear-lin.svg`、`accuracy.svg`、`touch-2d.svg`、`start-offset.svg`。其余从导出中仅以标签、图注或状态值出现的图形和互动，依据原文和截图重建。图示的范围、坐标、计数和百分比计算用于说明概念。
-- 原稿引用的第三方器件照片改用可访问的来源链接，站点不加载第三方图片或字体。
 
 ## 厂商资料与版本
 
@@ -31,7 +24,3 @@
 | [Using Path Solver — 新版求解器官方教程](https://academy.visualcomponents.com/lessons/using-path-solver/) | 5.0 起 |
 
 设备示例保留各自来源链接。[Home of Welding](https://www.home-of-welding.com/en/news/turning-welding-wire-into-sensor-6093) · [ABICOR BINZEL](https://blog.binzel-abicor.com/usa/weld-joint-finding-methods-explained) · [Робосварка](https://robotosvarka.ru/equipment/sistemy-lazernogo-slezheniya/datchik-opticheskogo-slezheniya-scansonic-th6d/) · [Scansonic 原厂资料](https://www.scansonic.de/en/products/th6d/)
-
-## 权利与许可
-
-`LICENSE` 的 MIT 许可适用于本项目新增的网站代码与新增图形。用户原稿、原始 SVG、Visual Components 软件界面截图、名称与商标及链接所指向的第三方材料沿用各自权利人的许可。该项目为独立中文学习资料。
