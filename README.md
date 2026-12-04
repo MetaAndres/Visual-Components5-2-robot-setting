@@ -4,6 +4,11 @@ Visual Components 5.2 新推出了 **AutoWeld**。
 
 这个功能很好用，特别是做大型结构件离线编程。
 
+<img width="3840" height="1958" alt="image" src="https://github.com/user-attachments/assets/393b7b1c-be75-48ca-938d-f48bcb2c63b1" />
+
+<img width="3840" height="1958" alt="image" src="https://github.com/user-attachments/assets/840e779a-d7a3-4fd6-a47b-c7c3bba7bd9d" />
+
+
 ## 我为什么做这份手册
 
 Solver 的参数需要各家设备厂商、集成商和使用者结合自己的工站来调。
